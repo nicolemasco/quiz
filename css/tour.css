@@ -1,0 +1,37 @@
+    @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+
+    
+    body {
+        overflow-x: hidden;
+        font-family: "Manrope", sans-serif;
+    }
+    
+    #container_principal {
+        width: 2000px;
+        height: 650px;
+    }
+    
+    .cursor {
+        cursor: pointer;
+    }
+    
+    header {
+        padding: 20px;
+        width: 100%;
+    }
+    
+    footer {
+        padding-bottom: 30px;
+    }
+    
+    header h1 {
+        text-align: center;
+    }
+    
+    footer h2 {
+        text-align: center;
+    }
+    
+    .fondo {
+        background-color: #130f0ba1;
+    }

@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+
+body {
+  overflow-x: hidden;
+  font-family: "Manrope", sans-serif;
+  background-color: #fffbf4;
+}
+
+* {
+  padding: 0px;
+  margin: 0px;
+}
+
+.formatos1 {
+  font-size: 50px;
+  color: #3a342b;
+  font-weight: 300;
+}
+
+
+.bannerweb {
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("/imagenes/portada.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh;
+  margin: 0;
+}
+
+.centrado {
+  text-align: center;
+}
+
+.bajar1 {
+  padding-top: 30px;
+}
+
+.bajar2 {
+  padding-top: 20%;
+}
+
+h1 {
+  color: #fff;
+  font-size: 70px;
+  font-weight: 600;
+}
+
+h2 {
+  color: #fff;
+  font-size: 30px;
+  padding: 0px 200px;
+  font-weight: 100;
+}
+
+.botones {
+  padding: 12px 36px;
+  font-size: 18px;
+  font-weight: 500;
+  color: #ffffff;
+  background: #e7c8aba1;
+  border-radius: 30px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.50s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.botones:hover {
+  background: #ffedd9c4;
+  color: #3a342b;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12), 0 4px 8px rgba(0, 0, 0, 0.06);
+}
